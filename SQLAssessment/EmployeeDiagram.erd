@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<diagram version="1" name="Employee.erd">
+	<entities>
+		<data-source id="sqlite_jdbc-1a17fd578d4-4f2e72293c389c71">
+			<entity id="1" name="data_science_team" fq-name="data_science_team" order="0" x="280" y="20"/>
+			<entity id="2" name="emp_record_table" fq-name="emp_record_table" order="1" x="40" y="80"/>
+			<entity id="3" name="proj_table" fq-name="proj_table" order="2" x="280" y="260"/>
+		</data-source>
+	</entities>
+	<relations>
+		<relation name="FK_data_science_team_emp_record_table" fq-name="data_science_team.FK_data_science_team_emp_record_table" type="fk" pk-ref="2" fk-ref="1"/>
+		<relation name="FK_emp_record_table_proj_table" fq-name="emp_record_table.FK_emp_record_table_proj_table" type="fk" pk-ref="3" fk-ref="2"/>
+	</relations>
+</diagram>
